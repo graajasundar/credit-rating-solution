@@ -1,0 +1,15 @@
+credit-rating-solution/
+├── backend/                ← FastAPI backend
+│   ├── main.py
+│   └── requirements.txt
+│
+└── frontend/               ← React frontend
+    ├── public/
+    ├── src/
+    │   ├── components/
+    │   │   ├── CreditForm.js
+    │   │   └── ScoreResult.js
+    │   ├── App.js
+    │   ├── App.css
+    │   └── index.js
+    └── package.json
